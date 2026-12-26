@@ -1,0 +1,27 @@
+#include<stdio.h>
+int main(){
+    int pizza_cost = 100;
+    int puff_cost = 20;
+    int cooldrink_cost = 10;
+    int no_of_pizzas;
+    int no_of_puffs;
+    int no_of_cooldrinks;
+    
+    printf("Enter the no of pizzas bought:");
+    scanf("%d",&no_of_pizzas);
+    
+    printf("Enter the no of puffs bought:");
+    scanf("%d",&no_of_puffs);
+    
+    printf("Enter the no of cooldrinks bought:");
+    scanf("%d",&no_of_cooldrinks);
+    
+    printf("Bill Details\n");
+    printf("No of pizzas:%d\n",no_of_pizzas);
+    printf("No of puffs:%d\n",no_of_puffs);
+    printf("No of cooldrinks:%d\n",no_of_cooldrinks);
+    
+    int total = no_of_pizzas*pizza_cost+no_of_puffs*puff_cost+no_of_cooldrinks*cooldrink_cost;
+    printf("Total price =  %d\n",total);
+    printf("ENJOY THE SHOW");
+    
